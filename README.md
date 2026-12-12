@@ -7,7 +7,7 @@ Mayhem Expanded is an expansion of Renegades, built upon Mayhem 3 Zero Hour and 
 - [Download Mayhem Expanded on ModDB](https://www.moddb.com/mods/mayhem-expanded)
 - [Azimuth source code and standalone releases](https://github.com/ECEStuff/Azimuth_Mayhem_MapGen)
 - [Discussion and support on the Egosoft forums](https://forum.egosoft.com/viewtopic.php?t=473331)
-- [Mayhem Expanded discussion and support — SWLU Discord](https://discord.com/invite/S587CRb)
+- [Mayhem Expanded Discord Server](https://discord.gg/7Z34mZWyMM)
 
 **Read the changelog included with your release before installing or updating.** It contains compatibility requirements, gameplay changes, and any additional migration steps.
 
