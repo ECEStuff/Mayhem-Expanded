@@ -72,7 +72,9 @@ Unmodified redistribution may retain the Mayhem Expanded name and original versi
 
 Modified versions containing the Contributions must not implement artificial access restrictions, digital rights management (DRM), paywalls, or feature locks that deliberately disable, degrade, or withhold functionality the modified project is otherwise technically capable of providing.
 
-They must not degrade output or withhold compatible features based on payment, keys, download source, or which Mayhem variant or fork a user picks. Naming or dropping a variant label alone does not justify reduced results when technical behavior stays compatible.
+In particular, they must not deliberately degrade outputs, impose artificial penalties, or withhold otherwise technically compatible functionality solely because of payment status, access keys, distribution source, or the user's choice of a Mayhem edition, variant, or independent fork.
+
+The designation, exclusion, or removal of an edition, variant, or fork from a list of supported configurations does not, by itself, justify deliberate degradation of otherwise technically compatible functionality.
 
 This condition does **not** prohibit:
 
@@ -109,9 +111,15 @@ Distributed copies and modifications of the Contributions must remain available 
 
 Distribution through standard X3 file formats, compression methods, and catalog archives satisfies this requirement where the distributed Contributions are accessible and editable using conventional X3 modding tools and are provided in their preferred form for modification. An ordinary mod archive containing such editable game files is sufficient; a separate source archive or public source repository is not required.
 
-Deliberate encryption, obfuscation, or other measures intended to prevent recipients from inspecting or modifying the Contributions are not permitted. Where distributed Contributions are not provided in their preferred form for modification, the corresponding editable source material, including modifications to the Contributions, must accompany the distribution or be made available to recipients through a clearly identified, freely accessible download location.
+Deliberate encryption, obfuscation, or other measures intended to prevent recipients from inspecting or modifying the Contributions are not permitted.
 
-Any combined app, binary, or library that embeds, links, or adapts these materials must publish full editable source and build steps free of charge. Standalone tools shipped beside the archive stay exempt only when they talk over external interfaces without embedding covered code.
+Where distributed Contributions are not provided in their preferred form for modification, the corresponding editable source material, including modifications to the Contributions, must accompany the distribution or be made available to recipients through a clearly identified, freely accessible download location.
+
+Distributed applications, executables, or libraries that incorporate the Contributions into an integrated derivative work must make the corresponding editable source of that derivative work, together with the instructions necessary to build or otherwise reproduce its distributed form, available to recipients free of charge.
+
+Independently developed components that merely communicate through external interfaces, read or write compatible game data, or are distributed alongside the Contributions without incorporating them are not subject to this additional source-disclosure requirement.
+
+Nothing in this section grants permission to redistribute third-party material contrary to its independently applicable licenses or permissions.
 
 Private use and modifications that are not distributed do not require publication or source disclosure.
 
