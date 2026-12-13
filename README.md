@@ -113,7 +113,7 @@ Azimuth replaces ZMap in this workflow. The old instructions for copying `TShips
 
 Use Azimuth's **Help** menu for generator instructions and the in-game encyclopedia for gameplay information. Consult the release changelog for changed rules and known issues.
 
-For discussion and support, visit the [Egosoft forum thread](https://forum.egosoft.com/viewtopic.php?t=473331) or the [SWLU Discord server](https://discord.com/invite/S587CRb). On Discord, use the appropriate Mayhem channel.
+For discussion and support, visit the [Egosoft forum thread](https://forum.egosoft.com/viewtopic.php?t=473331) or the [ Mayhem Expanded and Azimuth Discord Server](https://discord.gg/7Z34mZWyMM).
 
 When reporting a problem, include:
 
