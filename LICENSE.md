@@ -72,9 +72,7 @@ Unmodified redistribution may retain the Mayhem Expanded name and original versi
 
 Modified versions containing the Contributions must not implement artificial access restrictions, digital rights management (DRM), paywalls, or feature locks that deliberately disable, degrade, or withhold functionality the modified project is otherwise technically capable of providing.
 
-In particular, they must not deliberately restrict otherwise supported functionality solely because of payment status, access keys, distribution source, or the user's choice of a Mayhem edition or independent fork that the modified project expressly claims to support.
-
-Artificial restrictions include deliberate reductions in generated content, resource availability, configuration limits, or feature availability based solely on the identity of an otherwise supported edition, distribution, or fork, rather than on a genuine technical requirement or a gameplay mechanic applicable to that configuration.
+They must not degrade output or withhold compatible features based on payment, keys, download source, or which Mayhem variant or fork a user picks. Naming or dropping a variant label alone does not justify reduced results when technical behavior stays compatible.
 
 This condition does **not** prohibit:
 
@@ -113,10 +111,9 @@ Distribution through standard X3 file formats, compression methods, and catalog 
 
 Deliberate encryption, obfuscation, or other measures intended to prevent recipients from inspecting or modifying the Contributions are not permitted. Where distributed Contributions are not provided in their preferred form for modification, the corresponding editable source material, including modifications to the Contributions, must accompany the distribution or be made available to recipients through a clearly identified, freely accessible download location.
 
-This requirement does not extend to independently developed components that do not incorporate the Contributions and are merely distributed alongside them, or to third-party material that the distributor has no right to disclose. Separate third-party terms remain applicable; this exception does not authorize distribution of covered material where the requirements of this license and those separate terms cannot both be satisfied.
+Any combined app, binary, or library that embeds, links, or adapts these materials must publish full editable source and build steps free of charge. Standalone tools shipped beside the archive stay exempt only when they talk over external interfaces without embedding covered code.
 
 Private use and modifications that are not distributed do not require publication or source disclosure.
-
 
 ## DISCLAIMER OF WARRANTY AND LIABILITY
 
