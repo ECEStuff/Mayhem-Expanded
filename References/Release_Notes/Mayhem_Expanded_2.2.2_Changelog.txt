@@ -1,0 +1,114 @@
+Expanded has been updated to 2.2.2.
+
+Previous savegames compatibility: YES.  
+Previous galaxies compatibility: YES.
+
+Notes:
+- Due to explorers leading to a potential game freeze, 2.2.2 is released as a hotfix and part 1 of the 2.2.2 update. 
+- The second part of the planned 2.2.2 update will be released as 2.2.3.
+
+-----------------------------------------
+		ADDITIONS
+-----------------------------------------
+- N/A
+
+-----------------------------------------
+		CHANGES
+-----------------------------------------
+
+- Consolidated game-object texts into a single authoritative source, eliminating redundant text files, duplicate entries and delayed text loading.
+
+  Modified files:
+  - 8383-L044.xml
+  - 8483-L044.xml
+  - 12.cat/dat - /types/TShips.pck
+  - setup.Mayhem.xml
+  - setup.ZH.xml
+
+  Deprecated files:
+  - Mayhem.LoadTextIds.xml
+  - 9975-L044.xml
+  - 9700-L044.xml
+
+- Increased Spitfyre shields (2x25 MJ -> 3x25 MJ) to compensate for not starting with lasers.
+
+  Modified files:
+  - 12.cat/dat - /types/TShips.pck
+
+- Ship construction
+  - Refactored ship spawning and equipment initialization to simplify control flow and eliminate redundant operations.
+  - Centralized company faction detection through Mayhem.GetCompanies, retaining guaranteed internal defenses for Nomads and Terracorp.
+  - Centralized internal defense installation into a shared script used by ship construction and OCV virus takeovers, ensuring consistent faction, ship class, and difficulty-based defense rules.
+  - Prevented redundant installation of guaranteed internal defenses when the corresponding equipment is already present.
+
+  Modified scripts:
+  - Mayhem.BuildShip.xml
+  - Mayhem.OCVVirus.ResolveTakeover.xml
+  - Mayhem.EquipShip.InternalDefenses.xml (new helper script)
+
+- Deprecated Pirate Base spawn chance (50%) as it was compounding with Pirate Base spawning conditions, making PB spawns less consistent.
+
+  Modified scripts:
+  - ZH.Setup.Variables.xml
+  - ZH.Pirate.CheckBaseSpawn.xml
+
+- Jump Holes
+  - Reintroduced the distinct green/yellow portal effect (the old wormhole effect prior to 2.2) to visually differentiate Jump Holes from conventional wormholes.
+  - Separated Jump Hole visual assets from shared gate assets, allowing independent customization.
+  - Moved TerraformerGateEffect.pck from 12.cat/dat to 11.cat/dat in the dds folder.
+
+  Modified files:
+  - 11.cat/dat - /dds/JumpHoleEffect_Expand.pck
+  - 11.cat/dat - /objects/jumphole_*
+
+- Updated the main menu loading screen and main menu billboard. Thanks to Fallout/alexalsp for the new loading screen and main menu billboard.
+  - Save loading screens will be put in 2.2.3.
+
+  Modified files:
+  - 12.cat/dat - /dds/MZH_logo*
+  - 12.cat/dat - /L/true/LoadScrHD.jpg
+
+- Updated version number.
+
+  Modified scripts/files:
+  - setup.ZH.xml
+  - /mayhem_data/template_8379-L044.xml
+
+-----------------------------------------
+		FIXES
+-----------------------------------------
+
+- Explorers
+  - Fixed a game freeze that could occur when an Explorer attempted to deploy a satellite in its current sector while docked.
+  - Added safeguards against non-yielding mapping and recovery loops.
+  - Added recovery handling for unsuccessful satellite deployment.
+  - Existing Explorers are automatically restarted upon upgrading to 2.2.2 to activate these fixes.
+
+  Modified files:
+  - Mayhem.Task.Worker.Explorer.xml
+  - Mayhem.Debug.ExplorerAvoid.xml (new debug script)
+  - Mayhem.Debug.XenonTimers.xml (new debug script)  
+
+- Fixed the original .txt inside .dds issue. (Reported by dex_bot.)
+
+  Modified files:
+  - 10.cat/dat - /dds/interface_icons_XT_diff.pck
+
+- Fixed an issue where ship descriptions could revert to their older versions during gameplay.
+- Corrected the description IDs of affected Yaki ship variants so that they display their intended engine and shield array descriptions.
+- Corrected an incorrect text ID affecting the Tobosaku's name.
+- Corrected inconsistent line breaks in game-object and race descriptions. (Thanks to dex_bot for reporting.)
+  
+  Modified files:
+  - 8383-L044.xml
+  - 8483-L044.xml
+  - 12.cat/dat - /types/TShips.pck
+
+- Removed 17 conflicting DDS/PCK texture duplicates from 11.cat/dat, eliminating redundant asset definitions for nebula backgrounds and planetary lightmaps. (Reported by dex_bot.)
+  - PCK files are prioritized over DDS, so the conflicting DDS files were removed.
+  - The full report is documented in these locations:
+    - Original report: https://forum.egosoft.com/viewtopic.php?p=5325441#p5325441
+    - Confirmed details: https://discord.com/channels/1581230419217612881/1581261225067810929/1581261225067810929
+
+  Modified files:
+  - 11.cat/dat - /dds/*
