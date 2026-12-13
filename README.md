@@ -152,7 +152,7 @@ Always check the release changelog for specific savegame and galaxy compatibilit
 
 - **XenonArchitect7** — Tips and Flail Barrage Missile icon.
 - **Cycrow** — X3AP documentation and QnA.
-- **Fallout/Alexalsp** — Russian localization work.
+- **Fallout/Alexalsp** — Russian localization work, project banner (also used as the game's loading screen), and updated billboard logo displayed in the main menu.
 - **Solek** — Asteroid textures used in Expanded.
 - **XTC for X3TC/AP** — Goner TS/TP ship models.
 
