@@ -33,7 +33,7 @@ This is your **Expanded directory**, also called the **game root**. It contains 
 **Steam users:**
 
 - Set the game language to English before copying the installation.
-- Do not install the Bonus Package; it is incompatible with Mayhem 3.
+- Do not install the Bonus Package; it is incompatible with Mayhem.
 - Register your game with Egosoft and download the [no-Steam executable](https://www.egosoft.com/download/x3ap/bonus_en.php).
 - Replace `X3AP.exe` in your Expanded directory with the no-Steam executable.
 - See [Egosoft's Steam registration instructions](https://www.egosoft.com/support/faq/faq_answer_en.php?answer=2110&version=0) if needed.
@@ -85,7 +85,7 @@ Follow the comments in those files. Some settings apply only during initializati
 
 ### 5. Launch Expanded
 
-Run `X3AP.exe` from your Expanded directory.
+Run `X3AP.exe` from your Expanded directory. Alternatively, in Azimuth, click Start Game.
 
 Check that the selected galaxy's name appears in the bottom-right corner of the main menu, then start a new game.
 
