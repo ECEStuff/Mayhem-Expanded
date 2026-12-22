@@ -127,7 +127,7 @@ When reporting a problem, include:
 
 Expanded's installation instructions assume English game files.
 
-[Russian localization by Alexalsp](https://github.com/alexalsp2/Renegades_AddOns_russian) is available separately, but is outdated and may not match the current release. Do not assume it is compatible with Expanded 2.2.
+[Russian localization by Alexalsp](https://github.com/alexalsp2/Mayhem_Expanded_russian) is available separately.
 
 ## Versioning Policy
 
