@@ -13,8 +13,6 @@ Mayhem Expanded is an expansion of Renegades, built upon Mayhem 3 Zero Hour and 
 
 ## Before Installing
 
-**Mayhem Expanded 2.2 requires both a new game and a new galaxy generated with Azimuth. Existing saves and previously generated galaxies are not compatible.**
-
 For a fresh installation, you need:
 
 - A clean English installation of **X3: Albion Prelude**, without the Bonus Package.
