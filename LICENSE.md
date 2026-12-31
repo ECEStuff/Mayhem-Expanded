@@ -60,6 +60,8 @@ Such forks or modified versions must not:
 
 For example, titles such as **"Mayhem Expanded Plus"** or **"Mayhem Expanded 3"** are not permitted for independently maintained forks containing the Contributions when they would imply an official Mayhem Expanded release or succession without the maintainer's authorization.
 
+References to existing Mayhem installments, including Mayhem 1, Mayhem 2, and Mayhem 3, are permitted to identify a project's development lineage, provided the project maintains a distinct, non-confusing public identity. Independently maintained derivatives must not assume the standalone identity of an existing installment or imply that they constitute an officially authorized release of that installment without the relevant authorization.
+
 **Numbered Mayhem titles.** If a project incorporates all or part of the Contributions, with or without modification, you may distribute it under a numbered Mayhem title only if Joubarbe or his designated representative has expressly authorized that project's use of the title in writing before distribution.
 
 A numbered Mayhem title uses **Mayhem** with a series number of four or higher as all or part of the project's own public name. Examples include **Mayhem 4**, **Mayhem IV**, **Mayhem Four**, and **Mayhem 5**, with or without a subtitle. This rule applies equally to newly adopted and existing titles, even if the project is described as unofficial or is not a replacement for Mayhem Expanded.
