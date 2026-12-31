@@ -52,7 +52,7 @@ Forking, modifying, and independently maintaining the Contributions is permitted
 
 However, an independently maintained standalone fork or derivative release containing the Contributions that serves as a replacement for Mayhem Expanded must use a **distinct, non-confusing public name**, identify its own maintainer, and clearly disclose its relationship to Mayhem Expanded.
 
-Such forks or modified versions must not:
+Projects distributed under this license that incorporate all or part of the Contributions must not:
 
 - present themselves as an official release, continuation, sequel, successor, or next numbered version of **Mayhem Expanded** without authorization from its maintainer;
 - falsely claim authorization, endorsement, affiliation, or official succession from **Joubarbe, Hector0x, Mordan (Hairless-Ape)**, or their respective projects; or
@@ -60,7 +60,7 @@ Such forks or modified versions must not:
 
 For example, titles such as **"Mayhem Expanded Plus"** or **"Mayhem Expanded 3"** are not permitted for independently maintained forks containing the Contributions when they would imply an official Mayhem Expanded release or succession without the maintainer's authorization.
 
-References to existing Mayhem installments, including Mayhem 1, Mayhem 2, and Mayhem 3, are permitted to identify a project's development lineage, provided the project maintains a distinct, non-confusing public identity. Independently maintained derivatives must not assume the standalone identity of an existing installment or imply that they constitute an officially authorized release of that installment without the relevant authorization.
+**Existing Mayhem installments.** References to Mayhem 1, Mayhem 2, and Mayhem 3 are permitted to identify a project's development lineage, provided the project maintains a distinct, non-confusing public identity.
 
 **Numbered Mayhem titles.** If a project incorporates all or part of the Contributions, with or without modification, you may distribute it under a numbered Mayhem title only if Joubarbe or his designated representative has expressly authorized that project's use of the title in writing before distribution.
 
