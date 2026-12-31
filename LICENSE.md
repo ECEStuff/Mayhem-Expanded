@@ -58,7 +58,13 @@ Such forks or modified versions must not:
 - falsely claim authorization, endorsement, affiliation, or official succession from **Joubarbe, Hector0x, Mordan (Hairless-Ape)**, or their respective projects; or
 - imply that their policies, releases, or development decisions represent those of Mayhem Expanded or any predecessor project without the relevant contributor's authorization.
 
-For example, titles such as **"Mayhem Expanded Plus"** or **"Mayhem Expanded 3"** are not permitted for independently maintained forks containing the Contributions when they would imply an official Mayhem Expanded release or succession without the maintainer's authorization. Likewise, this license provides no authority to claim that a derivative is an official numbered successor to the original Mayhem series, such as **"Mayhem 4"** or **"Mayhem 5"**, on behalf of its original creator.
+For example, titles such as **"Mayhem Expanded Plus"** or **"Mayhem Expanded 3"** are not permitted for independently maintained forks containing the Contributions when they would imply an official Mayhem Expanded release or succession without the maintainer's authorization.
+
+**Numbered Mayhem titles.** If a project incorporates all or part of the Contributions, with or without modification, you may distribute it under a numbered Mayhem title only if Joubarbe or his designated representative has expressly authorized that project's use of the title in writing before distribution.
+
+A numbered Mayhem title uses **Mayhem** with a series number of four or higher as all or part of the project's own public name. Examples include **Mayhem 4**, **Mayhem IV**, **Mayhem Four**, and **Mayhem 5**, with or without a subtitle. This rule applies equally to newly adopted and existing titles, even if the project is described as unofficial or is not a replacement for Mayhem Expanded.
+
+This rule permits release numbers attached to a distinct project name, such as **Mayhem Frontier v4.0**, and accurate references to other projects for attribution, history, or compatibility, such as **Compatibility Patch for Mayhem 4**.
 
 Truthful descriptions such as **"Based on Mayhem Expanded"**, **"An independent fork of Mayhem Expanded"**, or **"Incorporates contributions from Mayhem Expanded"** are permitted. Retaining internal script names, variables, identifiers, file formats, and compatibility references is also permitted where necessary for interoperability, provided they are not used to misrepresent a project's public identity.
 
@@ -66,7 +72,7 @@ Compatibility patches, translations, add-ons, and other supplementary modificati
 
 Unmodified redistribution may retain the Mayhem Expanded name and original version.
 
-**This section governs only derivatives containing the Contributions.** It does not regulate Mayhem 3 itself, independently developed branches that do not contain the Contributions, or uses authorized by separate licenses or permissions from other rights holders. It does not revoke or narrow permissions independently granted by Joubarbe, Hector0x, Mordan, or any other contributor.
+**This section applies to distribution under this license, including partial reuse of the Contributions in another project.** It does not restrict projects that contain none of the Contributions or narrow rights independently granted under another license or permission, including permissions for earlier releases.
 
 ## 3. NO ARTIFICIAL ACCESS RESTRICTIONS
 
