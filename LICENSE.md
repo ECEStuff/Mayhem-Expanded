@@ -3,7 +3,7 @@
 Version 2.1
 
 **Mayhem Expanded**  
-Copyright (c) 2027 herobetty, for original Mayhem Expanded contributions.
+Copyright (c) 2026-2027 herobetty, for original Mayhem Expanded contributions.
 
 These are custom noncommercial, source-available license terms originally adapted from the MIT License. **They are not the MIT License or an open-source license as defined by the Open Source Initiative.** The permission grant below is subject to all conditions in this document, including attribution, independent fork identification, protection against artificial access restrictions, no monetization, and source availability.
 
