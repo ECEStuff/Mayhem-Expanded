@@ -1,6 +1,6 @@
 # MAYHEM EXPANDED NONCOMMERCIAL LICENSE
 
-Version 2.0
+Version 2.1
 
 **Mayhem Expanded**  
 Copyright (c) 2026 herobetty, for original Mayhem Expanded contributions.
